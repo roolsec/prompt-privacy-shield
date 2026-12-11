@@ -1,6 +1,6 @@
 {
   "name": "prompt-privacy-shield",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Local-only browser extension that detects and masks credentials and personal data in prompts before they reach AI web services.",
   "author": "roolsec",
