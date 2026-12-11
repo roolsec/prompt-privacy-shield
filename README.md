@@ -12,7 +12,7 @@
 
 <!-- Replace this placeholder by dragging and dropping your .mp4 video into the GitHub README editor, or linking a recorded GIF. -->
 
-_Demo video coming soon._
+https://github.com/user-attachments/assets/d76f6371-d5b9-4279-a739-48f46daeaef5
 
 ---
 
