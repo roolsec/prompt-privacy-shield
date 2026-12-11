@@ -1,0 +1,13 @@
+.*
+!/.gitignore
+!/.github/
+!/.github/workflows/
+!/.github/workflows/*.yml
+
+*.md
+!/README.md
+!/SECURITY.md
+!/PRIVACY.md
+
+node_modules/
+dist/

@@ -1,0 +1,30 @@
+{
+  "name": "prompt-privacy-shield",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-only browser extension that detects and masks credentials and personal data in prompts before they reach AI web services.",
+  "author": "roolsec",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "typecheck:core": "tsc -p tsconfig.core.json",
+    "typecheck:background": "tsc -p tsconfig.background.json",
+    "typecheck:extension": "tsc -p tsconfig.extension.json",
+    "typecheck:tests": "tsc -p tsconfig.tests.json",
+    "typecheck": "npm run typecheck:core && npm run typecheck:background && npm run typecheck:extension && npm run typecheck:tests",
+    "test": "node scripts/run-tests.mjs",
+    "build": "node scripts/build.mjs",
+    "build:chrome": "node scripts/build.mjs chrome",
+    "build:firefox": "node scripts/build.mjs firefox",
+    "verify": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "@types/chrome": "0.3.9",
+    "@types/node": "20.19.43",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2"
+  }
+}

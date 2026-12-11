@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2022"],
+    "types": []
+  },
+  "include": [
+    "src/core/**/*.ts",
+    "src/i18n/**/*.ts",
+    "src/extension/manifests/**/*.ts"
+  ]
+}

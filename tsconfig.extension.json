@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": ["chrome"]
+  },
+  "include": [
+    "src/extension/content/isolated.ts",
+    "src/extension/content/isolated/**/*.ts",
+    "src/extension/ui/**/*.ts"
+  ]
+}
