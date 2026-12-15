@@ -3,14 +3,15 @@
 # Prompt Privacy Shield
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
+[![Firefox Add-ons](https://img.shields.io/amo/v/prompt-privacy-shield?label=Firefox%20Add-ons&logo=firefox-browser)](https://addons.mozilla.org/addon/prompt-privacy-shield/)
 [![Browsers: Firefox 140+ & Chrome](https://img.shields.io/badge/Browsers-Firefox%20140%2B%20%7C%20Chrome-informational.svg)](#installation)
 [![Runtime Dependencies: Zero](https://img.shields.io/badge/Runtime%20Dependencies-0-success.svg)](#development)
 
 **Prompt Privacy Shield** is a local-only browser extension for Firefox (140+, including Firefox-based browsers such as LibreWolf and Zen) and Chromium-based browsers (Chrome, Edge, Brave) that detects and masks credentials, secrets, and personal data in prompts before they are sent to AI web services. Original values are stored locally in an isolated vault so you can inspect or restore them without exposing them to AI providers.
 
-## Demo
+<a href="https://addons.mozilla.org/addon/prompt-privacy-shield/"><img src="assets/get-the-addon.png" alt="Get the Add-on for Firefox" width="172" height="60"></a>
 
-<!-- Replace this placeholder by dragging and dropping your .mp4 video into the GitHub README editor, or linking a recorded GIF. -->
+## Demo
 
 https://github.com/user-attachments/assets/d76f6371-d5b9-4279-a739-48f46daeaef5
 
@@ -57,20 +58,26 @@ English (`en`), Chinese Simplified / 简体中文 (`zh`), French / Français (`f
 
 ## Installation
 
+### Firefox Add-ons (Recommended)
+
+Install directly from [Firefox Add-ons (AMO)](https://addons.mozilla.org/addon/prompt-privacy-shield/) for permanent installation and automatic updates on Firefox (140+) and Firefox-based browsers:
+
+<a href="https://addons.mozilla.org/addon/prompt-privacy-shield/"><img src="assets/get-the-addon.png" alt="Get the Add-on for Firefox" width="172" height="60"></a>
+
 ### From GitHub Releases
 
 Download the archive for your browser from [GitHub Releases](https://github.com/roolsec/prompt-privacy-shield/releases):
 
-- **Firefox 140+ / Firefox-based browsers (LibreWolf, Zen)** (`prompt-privacy-shield-<version>-firefox.zip`):
-  1. Open `about:debugging#/runtime/this-firefox`.
-  2. Click **Load Temporary Add-on...**.
-  3. Select the downloaded `.zip` archive directly (or `manifest.json` if extracted).
-     _(Temporary add-ons in Firefox reset when the browser restarts.)_
 - **Chrome / Edge / Brave** (`prompt-privacy-shield-<version>-chrome.zip`):
   1. Extract the `.zip` archive into a folder.
   2. Open `chrome://extensions` (or `edge://extensions`).
   3. Enable **Developer mode** (top-right toggle).
   4. Click **Load unpacked** and select the extracted folder.
+- **Firefox 140+ / Firefox-based (manual temporary install)** (`prompt-privacy-shield-<version>-firefox.zip`):
+  1. Open `about:debugging#/runtime/this-firefox`.
+  2. Click **Load Temporary Add-on...**.
+  3. Select the downloaded `.zip` archive directly (or `manifest.json` if extracted).
+     _(Temporary add-ons reset when the browser restarts; for permanent installation, use [Firefox Add-ons](https://addons.mozilla.org/addon/prompt-privacy-shield/).)_
 
 ### Build from Source
 
